@@ -1,0 +1,7 @@
+output/
+*.csv
+*.parquet
+*.duckdb
+__pycache__/
+.env
+logs/
